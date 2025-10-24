@@ -1,0 +1,17 @@
+# Ignore vendor libraries
+/fpdf/
+
+# Ignore user-uploaded content and images
+/img_bukti_transfer/
+/img_instruksi/
+/img_soal/
+/uploads/
+
+# Ignore temporary and debug files
+*.zip
+*.log
+debug_jawaban.txt
+*_temp.php
+
+# Ignore sensitive configuration files
+config.php
